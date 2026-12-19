@@ -52,3 +52,7 @@ This is a prototype, not a certified safety device. Box height is only a rough g
 ## Tests
 
 `python -m pytest` checks the decision rules, the spike filter and the alert cooldown without any hardware.
+
+---
+
+More of my work: [rania334.github.io/portfolio](https://rania334.github.io/portfolio/)
